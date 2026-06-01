@@ -32,9 +32,6 @@ mongoose.connect(process.env.MONGO_URI)
     .then(() => {
         console.log('Mongo connected');
     })
-    .then(() => {
-        console.log('User created');
-    })
     .catch(err => {
         console.error('Mongo error:', err);
     });
@@ -48,9 +45,9 @@ const User = mongoose.model("User", userSchema);
 // Creates the first document/row in table
 // First creates the Collection, then creates the first document
 //  *** Deletes After First Time ***
-User.create({
-    name: 'Tom'
-});
+// User.create({
+//     name: 'Tom'
+// });
 
 
 // Listens to request from the client, fetching all documents from the USER Collection
